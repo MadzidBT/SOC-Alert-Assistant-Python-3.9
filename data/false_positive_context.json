@@ -1,0 +1,6 @@
+{
+  "internal_scanner_ranges": ["10.0.5.0/24"],
+  "maintenance_window_utc": "02:00-04:00",
+  "known_service_accounts": ["svc-backup", "svc-monitoring"],
+  "notes": "Adaptez ce fichier à votre environnement (plages IP internes, fenêtres de maintenance, comptes de service)."
+}

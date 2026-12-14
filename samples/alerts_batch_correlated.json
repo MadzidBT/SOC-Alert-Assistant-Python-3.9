@@ -1,0 +1,6 @@
+[
+  {"rule_id": 5710, "rule_description": "sshd: multiple authentication failures", "srcip": "185.10.10.5", "user": "admin", "timestamp": "2026-01-10T02:43:21Z"},
+  {"rule_id": 5715, "rule_description": "sshd: authentication success after failures", "srcip": "185.10.10.5", "user": "admin", "timestamp": "2026-01-10T02:44:01Z"},
+  {"rule_id": 4012, "rule_description": "port scan detected", "srcip": "203.0.113.9", "user": null, "timestamp": "2026-01-10T01:15:00Z"},
+  {"rule_id": 6001, "rule_description": "unusual outbound data volume", "srcip": "10.0.0.5", "dstip": "185.10.10.5", "user": "admin", "timestamp": "2026-01-10T02:50:00Z"}
+]

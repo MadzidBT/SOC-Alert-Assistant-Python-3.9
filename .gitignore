@@ -1,0 +1,10 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+soc_alert_assistant.log
+.vscode/
+.idea/
+.DS_Store

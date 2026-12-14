@@ -1,0 +1,9 @@
+{
+  "rule_id": 4012,
+  "rule_description": "port scan detected",
+  "srcip": "10.0.5.14",
+  "user": null,
+  "timestamp": "2026-01-10T03:02:10Z",
+  "target_host": "10.0.0.5",
+  "ports_scanned": 42
+}
